@@ -1,4 +1,4 @@
-# 42sh
+# SHELL
 
 A functional Unix shell reimplementing the core behavior of **tcsh**, built as part of the 42sh project.
 
